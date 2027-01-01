@@ -16,6 +16,7 @@ function desenhar() {
   $("nomes").onchange = desenhar;
   $("tam").replaceChildren(campo(cfg, "size", { type: "number", min: 8, max: 96 }, Number));
   $("opa").replaceChildren(campo(cfg, "opacity", { type: "number", min: 0, max: 1, step: 0.05 }, Number));
+  $("clique").replaceChildren(campo(cfg, "soAoClicar", { type: "checkbox" }));
   $("linhas").replaceChildren(...cfg.marks.map((m,i) => {
     const d = el("div", { className: "linha", title: "Botão direito para remover" });
     d.append(campo(m, "active", { type: "checkbox" }), campo(m, "name", { type: "text", placeholder: "Nome" }),

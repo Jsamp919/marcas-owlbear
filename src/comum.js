@@ -29,6 +29,10 @@ function criar(token, mark, cfg, dpi, ordem) {
     .fontFamily(FONTE).fontSize(fonte).fontWeight(600).lineHeight(1).textAlign("CENTER").textAlignVertical("MIDDLE")
     .fillColor(mark.color).fillOpacity(1).strokeOpacity(0).strokeWidth(0)).metadata(meta("texto")).name(mark.name).build();
   texto.zIndex = fundo.zIndex + 1;
+  if (cfg.soAoClicar) {
+    fundo.metadata[NS+"/mark"].op = cfg.opacity; fundo.style.fillOpacity = 0;
+    texto.metadata[NS+"/mark"].op = 1; texto.text.style.fillOpacity = 0;
+  }
   return [fundo, texto];
 }
 // Reorganiza as marcas de um token, fechando os buracos
