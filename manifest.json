@@ -1,0 +1,10 @@
+{
+  "name": "Marcas",
+  "version": "1.0.0",
+  "manifest_version": 1,
+  "description": "Rótulos personalizados de condições nos tokens",
+  "author": "Jsamp919",
+  "icon": "/marcas-owlbear/icon.svg",
+  "background_url": "/marcas-owlbear/background.html",
+  "action": { "title": "Marcas", "icon": "/marcas-owlbear/icon.svg", "popover": "/marcas-owlbear/index.html", "width": 460, "height": 540 }
+}
